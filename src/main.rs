@@ -2,7 +2,7 @@ use std::env;
 use std::process::ExitCode;
 use std::time::Instant;
 
-use aoc2026::days::day01;
+use aoc2026::days::{day01, day02};
 use aoc2026::utils::try_read_input;
 
 const USAGE: &str = "\
@@ -19,6 +19,7 @@ type Solver = fn(&str) -> String;
 fn solvers(day: u8) -> Option<(Solver, Solver)> {
     match day {
         1 => Some((day01::part1, day01::part2)),
+        2 => Some((day02::part1, day02::part2)),
         _ => None,
     }
 }
